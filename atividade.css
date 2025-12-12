@@ -1,0 +1,89 @@
+*{
+	margin: 0;
+}
+.container{
+	background-color: wheat;
+	height: 33.3vh;
+	width: 100vw;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.textao{
+	background-color: wheat;
+	height: 33.3vh;
+	width: 100vw;
+}	
+#texto{
+	text-align: center;
+	padding-top: 30px;
+}
+.divs{
+	/*border: 1px solid black;*/
+	background-color: white;
+	height: 57vh;
+	width: 30vw;
+	margin: 20px;
+	display: flex;
+	justify-content: center;
+	align-items: flex-end;
+	/*font-size: larger;*/
+}
+h3{
+	font-size: xx-large;
+	margin-left: 5px;
+}
+.normal{
+	font-size: larger;
+	margin-left: 5px;
+}
+#gato1{
+	background-image: url("snow.png");
+	background-size: 100% 80%;
+	background-repeat: no-repeat;
+	display: flex;
+	justify-content: flex-end;
+	align-items: flex-start;
+	flex-direction: column;
+}
+#gato2{
+	background-image: url("siamespeduro.png");
+	background-size: 100% 80%;
+	background-repeat: no-repeat;
+	display: flex;
+	justify-content: flex-end;
+	align-items: flex-start;
+	flex-direction: column;
+
+}
+#gato3{
+	background-image: url("meg.png");
+	background-size: 100% 80%;
+	background-repeat: no-repeat;
+	display: flex;
+	justify-content: flex-end;
+	align-items: flex-start;
+	flex-direction: column;
+}
+#Button{
+	display: flex;
+	justify-content: flex-end;
+	align-items: bas;
+}
+button{
+	background-color: cyan;
+	text-align: center;
+	height: 10vh;
+	width: 20vw;
+	cursor: pointer;
+	font-size: larger;
+	margin-bottom: 30px;
+}
+#botao{
+	background-color: wheat;
+	height: 33.3vh;
+	width: 100vw;
+	display: flex;
+	justify-content: center;
+	align-items: flex-end;
+}
